@@ -1,0 +1,20 @@
+{
+  "name": "codeboard",
+  "package": "codeboard",
+  "version": "1.0.0",
+  "title": "مكتبة codeboard — مكتبة codeboard للغة APL للغة APL",
+  "description": "مكتبة codeboard للغة APL. كلمات عربية للغة APL تلف حزمة codeboard.",
+  "entry": "codeboard_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "codeboard"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "codeboard"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-codeboard"
+}
