@@ -3,7 +3,7 @@
  "package": "codeboard",
  "version": "1.0.0",
  "title": "مكتبة codeboard للغة APL",
- "description": "مكتبة codeboard للغة APL. كلمات عربية للغة APL تلف حزمة codeboard.",
+ "description": "لوحة معلومات لمستودعات git المحلية بأسماء عربية: إيجاد المستودع وقراءة الأوامر.",
  "entry": "codeboard_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
